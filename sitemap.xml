@@ -423,22 +423,6 @@
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://labkitpro.com/uncertainty/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://labkitpro.com/uncertainty/" />
-<xhtml:link rel="alternate" hreflang="zh-CN" href="https://labkitpro.com/zh/uncertainty/" />
-<lastmod>2026-11-30</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://labkitpro.com/zh/uncertainty/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://labkitpro.com/uncertainty/" />
-<xhtml:link rel="alternate" hreflang="zh-CN" href="https://labkitpro.com/zh/uncertainty/" />
-<lastmod>2026-11-30</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
 <loc>https://labkitpro.com/transition/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://labkitpro.com/transition/" />
 <xhtml:link rel="alternate" hreflang="zh-CN" href="https://labkitpro.com/zh/transition/" />
