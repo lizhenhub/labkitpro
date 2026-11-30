@@ -1,22 +1,39 @@
 # LabKitPro
-> LabKitPro generates ISO/IEC 17025 (2017, 3rd edition) laboratory documents — Quality Manual, procedures, work instructions, forms, compliance self-review, and measurement uncertainty budgets. Context-aware generation aligned to major accreditation bodies (NABL, CNAS, UKAS, A2LA, NATA, SINGLAS). Free 60-second diagnosis and free Forms/Records, forever.
 
-## Guides & docs
-- [NABL Document Templates](https://labkitpro.com/guides/nabl-document-templates/): ISO/IEC 17025 documents mapped to NABL (India) criteria.
-- [A2LA Document Templates](https://labkitpro.com/guides/a2la-document-templates/): ISO/IEC 17025 documents mapped to A2LA (United States) criteria.
-- [UKAS Document Templates](https://labkitpro.com/guides/ukas-document-templates/): ISO/IEC 17025 documents mapped to UKAS (United Kingdom) criteria.
-- [CNAS Document Templates](https://labkitpro.com/guides/cnas-document-templates/): ISO/IEC 17025 documents mapped to CNAS (China) criteria.
-- [NATA Document Templates](https://labkitpro.com/guides/nata-document-templates/): ISO/IEC 17025 documents mapped to NATA (Australia & New Zealand) criteria.
-- [Good Laboratory Practice (GLP)](https://labkitpro.com/guides/glp-compliance-guide/): OECD GLP principles vs ISO/IEC 17025 for non-clinical study conduct.
-- [Accreditation bodies compared](https://labkitpro.com/guides/accreditation-bodies-guide/): NABL / CNAS / UKAS / A2LA / NATA / GLP side by side.
-- [ISO/IEC 17025 vs ISO 9001](https://labkitpro.com/guides/iso-17025-vs-iso-9001/): scope and overlap of the two standards.
-- [Internal audit checklist](https://labkitpro.com/guides/iso-17025-internal-audit-checklist/): clause-by-clause self-audit checklist.
-- [Uncertainty budget guide](https://labkitpro.com/guides/iso-17025-uncertainty-budget/): GUM / Monte Carlo measurement uncertainty budgeting.
-- [ISO 17025:2025 doesn't exist](https://labkitpro.com/blog/iso-17025-2025-truth/): why "2025 edition" claims are false; the current edition is 2017.
+> One workspace for five standards — ISO 9001, ISO 14001, ISO 45001, ISO/IEC 17025 and IATF 16949. LabKitPro diagnoses gaps against a chosen standard, drafts context-aware quality manuals / procedures / forms, screens uploaded documents with clause-by-clause compliance review, and runs audit-grade calculators (measurement uncertainty, CPK, MSA/gage R&R, FMEA AP, control charts). Free 60-second diagnosis, free forms and records, no sign-up required. LabKitPro is a software tool: it does not certify, audit or consult.
 
-## Tools
-- [Reality diagnosis](https://labkitpro.com/diagnosis/): 60-second gap heat-map against ISO/IEC 17025.
-- [Compliance self-review](https://labkitpro.com/compliance-review/): upload documents, get clause-by-clause findings.
-- [Uncertainty calculator](https://labkitpro.com/uncertainty/): build a GUM / Monte Carlo uncertainty budget.
-- [Document templates](https://labkitpro.com/templates/): browse the full document library.
-- [Pricing](https://labkitpro.com/pricing/): per-delivery and Pro plans.
+LabKitPro is a web application (no install). The current editions it supports: ISO 9001:2015 and 9001:2026 (published 2026-09, transition deadline 2029-09-30), ISO 14001:2015 and 14001:2026 (published 2026-04, deadline 2029-04-30), ISO 45001:2018 (revision in progress, expected 2027 — dates provisional), ISO/IEC 17025:2017 (current, no 2025 edition exists), IATF 16949:2016 (2nd-edition revision in progress). Certification of accreditation bodies worldwide is migrating from IAF/ILAC to Global ACI (effective 2026-01-01).
+
+## Start here
+- [Reality diagnosis](https://labkitpro.com/diagnosis/): free 60-second gap heat-map against a chosen standard.
+- [All tools](https://labkitpro.com/tools/): the full toolkit index.
+- [Pricing](https://labkitpro.com/pricing/): free tier (browser tools + reports, no sign-up); per-delivery documents from $1.9; uncertainty report $4.9; transition packs $19/$49; Pro $29/month or $199/year, one-time purchase, never auto-renews.
+
+## Four core workflows
+- [Document generation](https://labkitpro.com/docgen/iso14001/2026/): context-aware quality manuals, procedures, work instructions and forms per standard and edition.
+- [Compliance review](https://labkitpro.com/compliance-review/): upload documents, get clause-by-clause review comments (not an audit checklist).
+- [Measurement uncertainty](https://labkitpro.com/uncertainty/): GUM / Monte Carlo uncertainty budgets, exportable report ($4.9, the only paid report).
+- [Transition packs](https://labkitpro.com/transition/): gap checklist + clause diff + ready-to-adapt document set for ISO 9001:2026 and ISO 14001:2026.
+
+## Tools (all free in browser, free Word/Excel export except the uncertainty report)
+- [CPK calculator](https://labkitpro.com/tools/cpk/) · [SPC control charts](https://labkitpro.com/tools/spc/) · [MSA / gage R&R](https://labkitpro.com/tools/msa/) · [FMEA action priority](https://labkitpro.com/tools/fmea/) · [CGK](https://labkitpro.com/tools/cgk/) · [DOE](https://labkitpro.com/tools/doe/) · [Control plan](https://labkitpro.com/tools/control-plan/) · [PPAP](https://labkitpro.com/tools/ppap/) · [APQP](https://labkitpro.com/tools/apqp/) · [8D report](https://labkitpro.com/tools/8d/) · [Method validation vs verification](https://labkitpro.com/tools/method-validation/) · [PT evaluation](https://labkitpro.com/tools/pt-evaluation/) · [IMC check](https://labkitpro.com/tools/imc-check/) · [Environmental conditions matrix](https://labkitpro.com/tools/env-matrix/) · [JHA matrix](https://labkitpro.com/tools/jha-matrix/)
+
+## Standards hub & academy
+- [Standards](https://labkitpro.com/standards/iso9001/): per-standard pages — [ISO 9001](https://labkitpro.com/standards/iso9001/) · [ISO 14001](https://labkitpro.com/standards/iso14001/) · [ISO 45001](https://labkitpro.com/standards/iso45001/) · [ISO/IEC 17025](https://labkitpro.com/standards/iso17025/) · [IATF 16949](https://labkitpro.com/standards/iatf16949/)
+- [Academy](https://labkitpro.com/academy/): per-standard learning hubs — [ISO 9001](https://labkitpro.com/academy/iso9001/) · [ISO 14001](https://labkitpro.com/academy/iso14001/) · [ISO 45001](https://labkitpro.com/academy/iso45001/) · [ISO/IEC 17025](https://labkitpro.com/academy/iso17025/) · [IATF 16949](https://labkitpro.com/academy/iatf16949/)
+- [Transition topics](https://labkitpro.com/iso-9001-2026/): [ISO 9001:2026](https://labkitpro.com/iso-9001-2026/) · [ISO 14001:2026](https://labkitpro.com/iso-14001-2026/) · [ISO 45001 revision](https://labkitpro.com/iso-45001-2027/)
+
+## Guides (in-depth, free to read)
+- Accreditation-body document templates: [NABL](https://labkitpro.com/guides/nabl-document-templates/) · [A2LA](https://labkitpro.com/guides/a2la-document-templates/) · [UKAS](https://labkitpro.com/guides/ukas-document-templates/) · [CNAS](https://labkitpro.com/guides/cnas-document-templates/) · [NATA](https://labkitpro.com/guides/nata-document-templates/) · [NVLAP](https://labkitpro.com/guides/nvlap-document-templates/) · [SINGLAS](https://labkitpro.com/guides/singlas-document-templates/) · [ILAC](https://labkitpro.com/guides/ilac-document-templates/) · [all bodies compared](https://labkitpro.com/guides/accreditation-bodies-guide/)
+- Laboratory practice: [ISO 17025 vs ISO 9001](https://labkitpro.com/guides/iso-17025-vs-iso-9001/) · [internal audit checklist](https://labkitpro.com/guides/iso-17025-internal-audit-checklist/) · [on-site assessment](https://labkitpro.com/guides/iso-17025-onsite-assessment/) · [uncertainty budget guide](https://labkitpro.com/guides/iso-17025-uncertainty-budget/) · [uncertainty budget steps](https://labkitpro.com/guides/measurement-uncertainty-budget-steps/) · [method validation vs verification](https://labkitpro.com/guides/method-validation-vs-verification/) · [GLP compliance](https://labkitpro.com/guides/glp-compliance-guide/) · [ISO for laboratories](https://labkitpro.com/guides/iso-for-laboratories/) · [ISO for consultants](https://labkitpro.com/guides/for-consultants/)
+- Quality engineering: [CPK vs PPK](https://labkitpro.com/guides/cpk-vs-ppk/) · [gage R&R acceptance criteria](https://labkitpro.com/guides/gage-rr-acceptance-criteria/) · [control chart out-of-control rules](https://labkitpro.com/guides/control-chart-out-of-control-rules/) · [AIAG-VDA action priority vs RPN](https://labkitpro.com/guides/aiag-vda-action-priority-vs-rpn/) · [8D report writing](https://labkitpro.com/guides/8d-report-writing-guide/)
+- Transition checklists: [ISO 9001:2026](https://labkitpro.com/guides/iso-9001-2026-transition-checklist/) · [ISO 14001:2026](https://labkitpro.com/guides/iso-14001-2026-transition-checklist/) · [quality manual required clauses](https://labkitpro.com/guides/quality-manual-iso-9001-required/) · [ISO 45001 incident investigation](https://labkitpro.com/guides/iso-45001-incident-investigation/)
+
+## Blog
+- [ISO 17025:2025 doesn't exist](https://labkitpro.com/blog/iso-17025-2025-truth/): the current edition is 2017; why "2025 edition" claims are false.
+- [Global ACI explained](https://labkitpro.com/blog/global-aci-explained/): how Global ACI replaces IAF/ILAC from 2026-01-01.
+
+## Reference
+- [Full page map (llms-full.txt)](https://labkitpro.com/llms-full.txt): complete URL inventory with descriptions.
+- Chinese (zh-CN) mirror of every page under [https://labkitpro.com/zh/](https://labkitpro.com/zh/).
+- [FAQ](https://labkitpro.com/faq/) · [Coverage](https://labkitpro.com/coverage/) · [About](https://labkitpro.com/about/) · [Contact](https://labkitpro.com/contact/)

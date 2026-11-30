@@ -1,8 +1,77 @@
 1:"$Sreact.fragment"
-2:T13ae,<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
- {"@type":"Question","name":"What is the relationship between CNAS and ISO/IEC 17025?","acceptedAnswer":{"@type":"Answer","text":"CNAS (China National Accreditation Service for Conformity Assessment) is China's national accreditation body. Its criteria CNAS-CL01:2018 adopts ISO/IEC 17025:2017, so a CNAS-accredited lab demonstrates compliance with the 2017 edition of the standard."}},
- {"@type":"Question","name":"Can I generate CNAS-ready documents without a consultant?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set your context to Country: China and Accreditation body: CNAS, run a free 60-second diagnosis, and generate drafts in minutes. Forms and records are free forever; full downloads are priced per delivery."}}
-]}</script><div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#1f2733;line-height:1.7;max-width:820px;margin:0 auto;padding:28px 20px;">
+2:T19bc,<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://labkitpro.com/guides/cnas-document-templates/#article",
+   "headline": "CNAS Document Templates for ISO/IEC 17025 Accreditation (China)",
+   "description": "Generate context-aware CNAS-aligned ISO/IEC 17025:2017 documents. Quality Manual, procedures, and uncertainty budgets mapped to CNAS-CL01 — in minutes, pay only to download.",
+   "dateModified": "2026-11-30",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Organization",
+    "name": "LabKitPro",
+    "url": "https://labkitpro.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "LabKitPro",
+    "url": "https://labkitpro.com/"
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://labkitpro.com/guides/cnas-document-templates/"
+   },
+   "articleSection": "Practical guides"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the relationship between CNAS and ISO/IEC 17025?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "CNAS (China National Accreditation Service for Conformity Assessment) is China's national accreditation body. Its criteria CNAS-CL01:2018 adopts ISO/IEC 17025:2017, so a CNAS-accredited lab demonstrates compliance with the 2017 edition of the standard."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I generate CNAS-ready documents without a consultant?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Set your context to Country: China and Accreditation body: CNAS, run a free 60-second diagnosis, and generate drafts in minutes. Forms and records are free forever; full downloads are priced per delivery."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Academy",
+     "item": "https://labkitpro.com/academy/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Practical guides",
+     "item": "https://labkitpro.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "CNAS Document Templates for ISO/IEC 17025 Accreditation (China)",
+     "item": "https://labkitpro.com/guides/cnas-document-templates/"
+    }
+   ]
+  }
+ ]
+}</script><div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#1f2733;line-height:1.7;max-width:820px;margin:0 auto;padding:28px 20px;">
 <a href="https://labkitpro.com/templates/" style="text-decoration:none;color:#2563eb;font-weight:700;">← LabKitPro</a>
 <div style="background:#0f9d58;color:#fff;border-radius:10px;padding:14px 18px;margin:14px 0 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
   <span style="font-weight:700;font-size:15px;">Free 60-second readiness diagnosis — the full Word gap report is free forever, no sign-up.</span>
@@ -42,15 +111,15 @@
 a:X
 a:C
 0:{"buildId":"labkitpro-2026-11","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],null,"$L3"]}],"isPartial":"$@4","staleTime":"$5","varyParams":null},{"rsc":"$L6","isPartial":"$@7","staleTime":"$5","varyParams":null},{"rsc":"$L8","isPartial":"$@9","staleTime":"$5","varyParams":"$a"},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$5","varyParams":"$a"}],"isUpgradeableISRFallback":false,"a":"$@d","rootVaryParams":null,"needsRuntimeRequest":"$@e"}
-f:I[97367,["/_next/static/chunks/1y4_9jmqec_j3.js","/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/3j9w__s_pmzpu.js","/_next/static/chunks/0hfdof3v_9ru-.js","/_next/static/chunks/3rph15e_z5ugy.js"],"OutletBoundary"]
+f:I[97367,["/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/3aefytpatdxem.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/444q73e--nmz6.js","/_next/static/chunks/0idocrc_iqwfy.js","/_next/static/chunks/3j9w__s_pmzpu.js"],"OutletBoundary"]
 10:"$Sreact.suspense"
-12:I[97367,["/_next/static/chunks/1y4_9jmqec_j3.js","/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/3j9w__s_pmzpu.js","/_next/static/chunks/0hfdof3v_9ru-.js","/_next/static/chunks/3rph15e_z5ugy.js"],"ViewportBoundary"]
-13:I[97367,["/_next/static/chunks/1y4_9jmqec_j3.js","/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/3j9w__s_pmzpu.js","/_next/static/chunks/0hfdof3v_9ru-.js","/_next/static/chunks/3rph15e_z5ugy.js"],"MetadataBoundary"]
-14:I[27201,["/_next/static/chunks/1y4_9jmqec_j3.js","/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/3j9w__s_pmzpu.js","/_next/static/chunks/0hfdof3v_9ru-.js","/_next/static/chunks/3rph15e_z5ugy.js"],"IconMark"]
-15:I[39756,["/_next/static/chunks/1y4_9jmqec_j3.js","/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/3j9w__s_pmzpu.js","/_next/static/chunks/0hfdof3v_9ru-.js","/_next/static/chunks/3rph15e_z5ugy.js"],"default"]
-16:I[37457,["/_next/static/chunks/1y4_9jmqec_j3.js","/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/3j9w__s_pmzpu.js","/_next/static/chunks/0hfdof3v_9ru-.js","/_next/static/chunks/3rph15e_z5ugy.js"],"default"]
+12:I[97367,["/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/3aefytpatdxem.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/444q73e--nmz6.js","/_next/static/chunks/0idocrc_iqwfy.js","/_next/static/chunks/3j9w__s_pmzpu.js"],"ViewportBoundary"]
+13:I[97367,["/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/3aefytpatdxem.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/444q73e--nmz6.js","/_next/static/chunks/0idocrc_iqwfy.js","/_next/static/chunks/3j9w__s_pmzpu.js"],"MetadataBoundary"]
+14:I[27201,["/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/3aefytpatdxem.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/444q73e--nmz6.js","/_next/static/chunks/0idocrc_iqwfy.js","/_next/static/chunks/3j9w__s_pmzpu.js"],"IconMark"]
+15:I[39756,["/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/3aefytpatdxem.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/444q73e--nmz6.js","/_next/static/chunks/0idocrc_iqwfy.js","/_next/static/chunks/3j9w__s_pmzpu.js"],"default"]
+16:I[37457,["/_next/static/chunks/2akdks3-2ha_8.js","/_next/static/chunks/3aefytpatdxem.js","/_next/static/chunks/42htiodil6zfc.js","/_next/static/chunks/444q73e--nmz6.js","/_next/static/chunks/0idocrc_iqwfy.js","/_next/static/chunks/3j9w__s_pmzpu.js"],"default"]
 3:["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]
-6:["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L13",null,{"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"CNAS Document Templates for ISO/IEC 17025 Accreditation (China)"}],["$","meta","1",{"name":"description","content":"Generate context-aware CNAS-aligned ISO/IEC 17025:2017 documents. Quality Manual, procedures, and uncertainty budgets mapped to CNAS-CL01 — in minutes, pay only to download."}],["$","link","2",{"rel":"canonical","href":"https://labkitpro.com/guides/cnas-document-templates/"}],["$","meta","3",{"property":"og:title","content":"LabKitPro — five standards, one workspace"}],["$","meta","4",{"property":"og:description","content":"One workspace for ISO 9001, ISO 14001, ISO 45001, ISO/IEC 17025 and IATF 16949 — diagnose gaps, draft documents, screen compliance, run audit-grade calculators. Free to start."}],["$","meta","5",{"property":"og:site_name","content":"LabKitPro"}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"LabKitPro — five standards, one workspace"}],["$","meta","10",{"name":"twitter:description","content":"One workspace for ISO 9001, ISO 14001, ISO 45001, ISO/IEC 17025 and IATF 16949 — diagnose gaps, draft documents, screen compliance, run audit-grade calculators. Free to start."}],["$","link","11",{"rel":"icon","href":"/favicon.ico?favicon.0k47nb0iizce_.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","12",{"rel":"icon","href":"/icon.png?icon.3ysqfwchs9lft.png","sizes":"512x512","type":"image/png"}],["$","$L14","13",{}]]}]}]}],null]}]
+6:["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L13",null,{"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"CNAS Document Templates for ISO/IEC 17025 Accreditation (China)"}],["$","meta","1",{"name":"description","content":"Generate context-aware CNAS-aligned ISO/IEC 17025:2017 documents. Quality Manual, procedures, and uncertainty budgets mapped to CNAS-CL01 — in minutes, pay only to download."}],["$","link","2",{"rel":"canonical","href":"https://labkitpro.com/guides/cnas-document-templates/"}],["$","meta","3",{"property":"og:title","content":"LabKitPro — five standards, one workspace"}],["$","meta","4",{"property":"og:description","content":"One workspace for ISO 9001, ISO 14001, ISO 45001, ISO/IEC 17025 and IATF 16949 — diagnose gaps, draft documents, screen compliance, run audit-grade calculators. Free to start."}],["$","meta","5",{"property":"og:site_name","content":"LabKitPro"}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:image","content":"https://labkitpro.com/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"LabKitPro — five standards, one workspace"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"LabKitPro — five standards, one workspace"}],["$","meta","14",{"name":"twitter:description","content":"One workspace for ISO 9001, ISO 14001, ISO 45001, ISO/IEC 17025 and IATF 16949. Free to start, no sign-up."}],["$","meta","15",{"name":"twitter:image","content":"https://labkitpro.com/og.png"}],["$","link","16",{"rel":"icon","href":"/favicon.ico?favicon.0k47nb0iizce_.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","17",{"rel":"icon","href":"/icon.png?icon.3ysqfwchs9lft.png","sizes":"512x512","type":"image/png"}],["$","$L14","18",{}]]}]}]}],null]}]
 8:["$","$1","c",{"children":[null,["$","$L15",null,{"parallelRouterKey":"children","template":["$","$L16",null,{}]}]]}]
 b:["$","$1","c",{"children":[null,["$","$L15",null,{"parallelRouterKey":"children","template":["$","$L16",null,{}]}]]}]
 e:true

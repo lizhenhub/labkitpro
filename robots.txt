@@ -2,4 +2,25 @@ User-Agent: *
 Allow: /
 Disallow: /resources/_skeleton/
 
+User-Agent: OAI-SearchBot
+Allow: /
+
+User-Agent: ChatGPT-User
+Allow: /
+
+User-Agent: PerplexityBot
+Allow: /
+
+User-Agent: Claude-SearchBot
+Allow: /
+
+User-Agent: Claude-User
+Allow: /
+
+User-Agent: Bingbot
+Allow: /
+
+User-Agent: Googlebot
+Allow: /
+
 Sitemap: https://labkitpro.com/sitemap.xml
