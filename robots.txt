@@ -1,6 +1,7 @@
 User-Agent: *
 Allow: /
 Disallow: /resources/_skeleton/
+Disallow: /api/
 
 User-Agent: OAI-SearchBot
 Allow: /
